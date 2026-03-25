@@ -2,30 +2,34 @@
 
 # Hi, I'm Cheyanne <img src="./happy_sheltie.gif" width="100px">
 
-**Data Analysis - Spatial Visualization - Human-Centered Design - Climate‑Resilient Planning**
+Forensic Ecology – Environmental Data Science – Geochemical Visualization – Climate-Informed Taphonomy
 
 ## About Me
 
-I’m a data analysit with a background in cultural resource management and occupational therapy, now focusing on spatial data analysis and visualization. 
-I approach data as both a technical and narrative tool. 
-Through spatial analysis and visualization, I translate complex patterns into accessible insights that inform the evolution of public spaces and urban systems.
+I’m a data analyst with a background in cultural resource management and occupational therapy, now focusing on forensic ecology, environmental data science, and spatial visualization.
+I approach data as both a technical framework and a form of storytelling—one that connects people, landscapes, and evidence.
+Through spatial and geochemical analysis, I aim to translate complex environmental and biological patterns into insights that can one day inform human rights investigations, climate resilience, and ecological understanding.
 
 ```mermaid
 graph LR
-   A[Occupational Therapy] --> B[Data Analysis & Spatial Skills]
+    A[Occupational Therapy] --> B[Data Analysis & Spatial Skills]
     C[Cultural Heritage] --> B
-    D[SQL<br/>Excel<br/>Tableau<br/>Python] --> B
-    B --> E[Urbanism<br/>Architecture<br/>Data Storytelling]
+    D[SQL<br/>Python<br/>Tableau<br/>Excel<br/>GIS Tools] --> B
+    B --> E[Forensic Ecology<br/>Environmental Data Science<br/>Geochemical Modeling]
+    E --> F[Human Rights<br/>Environmental Resilience<br/>Science Communication]
+
 ```
 
 ## 🛠️ Current Toolkit
 
 | Toolkit | Learning | Status | Projects |
-|---------|----------|--------|----------|
-| 💾 **SQL** | 🟢 Active | Database querying and management | |
-| 📊 **Excel** | 🟢 Strong | Data cleaning and analytical workflows | |
-| 📈 **Tableau** | 🟡 Building | Interactive dashboards and storytelling | |
-| 🐍 **Python** | 🟡 Building | Data analysis, automation, and scripting | |
+|----------|-----------|---------|-----------|
+| 💾 **SQL** | 🟢 Active | Integrating isotope, soil, and climate datasets; building ETL pipelines | Gravesoil Nutrient Flux, geoFOR PMI Kinetics |
+| 🐍 **Python** | 🟡 Building | Modeling decomposition, nutrient flux, and geochemical signals (pandas, scikit‑learn, scipy) | EAAF Provenancing, geoFOR PMI Kinetics |
+| 📊 **Excel** | 🟢 Strong | Managing field/lab data and performing temporal‑spatial trend analysis | Vass Pig Data Integration |
+| 📈 **Tableau** | 🟡 Building | Designing accessible, justice‑oriented visualizations and dashboards | EAAF Dashboard, Nutrient Flux Flow |
+| 🌍 **Geospatial Tools** | 🟡 Exploring | Mapping ecological and forensic processes via GIS + remote sensing | Climate–Decomposition Mapping |
+| ⚖️ **Data4Justice Accelerator** | 🔵 Upcoming| Preparing to apply for Summer 2026; focus on ethical data analytics and human‑rights applications | Ongoing Applied Projects |
 
 ## Professional Foundation
 
@@ -57,26 +61,26 @@ These expereinces have strengthened my ability to:
 ## 🎯 What I'm Building
 <div align="left">
 
-I’m building a career that blends analytical precision and data‑driven organization with an expanding focus on urban systems, spatial storytelling, and climate‑resilient design.
-My work explores how culture, environment, and community shape one another across time and place.
+I’m building a career that bridges data science, environmental forensics, and human-centered research. My work focuses on how biological, chemical, and climatic processes intersect with questions of identity, memory, and justice. Through projects in isotope geochemistry, decomposition ecology, and data visualization, I explore how science can help uncover hidden stories in the landscape—connecting environmental insight with human rights and resilience.
 
-- **SQL** → Clean, reliable data sources  
-- **Excel** → Historical data + modern analysis = **place evolution**  
-- **Tableau** → Accessibility + human-centered visualization  
-- **Python** → Automation + scalable data workflows  
-- **Spatial Design** → Accessibility + human-centered mapping
+- **SQL** → Integrating isotope, soil, and climate datasets into clean, reliable foundations  
+- **Python** → Modeling decomposition, nutrient flux, and geochemical signals with scalable workflows  
+- **Tableau** → Turning forensic and environmental data into transparent, justice‑oriented visualizations  
+- **Excel** → Managing field and lab records for temporal and spatial pattern analysis  
+- **Geospatial Tools** → Mapping ecological processes and human histories across landscapes  
+- **Data4Justice Accelerator** → Strengthening data ethics and human‑rights‑centered analytics through applied projects bridging forensic science, equity, and accountability
 
 </div>
 
 ## 🔮 Long-term Vision
 
-> *modern spaces + historical layers + human-centered design = spatial storytelling*
+> *forensic ecology + human rights + geochemical insight = science with empathy and environmental resilience*
 
 <div align='left'>
 
-**🎯 Future Goal:** Bridge data analysis with sustainable, tradition-informed urban design—studying hanok architecture to connect analytics with culturally grounded planning.
+🎯 Future Goal: I’m working toward a path that bridges forensic ecology, environmental data science, and biological anthropology—using analytical tools to trace how people, climate, and landscape intersect. My goal is to pursue an MSc in Forensic Taphonomy (University of Edinburgh) and later a DPhil in Biological Anthropology (Oxford), focusing on isotope geochemistry, decomposition ecology, and climate-resilient forensics.
 
-**🌟 Mission:** Blend traditional design principles with sustainable, people-centered urban planning
+🌟 Mission: I’m driven by the idea that environmental data can reveal more than ecological change—it can help locate the missing, protect vulnerable ecosystems, and preserve memory. Through projects combining forensic chemistry, remote sensing, and data visualization, I hope to collaborate with organizations like the EAAF (Argentine Forensic Anthropology Team), ICMP, and the Human Rights Data Analysis Group (HRDAG) to support science that restores truth, accountability, and connection between people and their environments.
 
 </div>
 
@@ -85,7 +89,7 @@ My work explores how culture, environment, and community shape one another acros
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/cheyanne-richardson)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:cheyanne.richardson@proton.me)
 
-**Open to projects:** I’m interested in projects at the intersection of data visualization, human-centered design, and environmental data, with a focus on public space design and climate-resilient infrastructure planning.
+**Open to projects:** I’m interested in data-intensive projects at the intersection of forensic ecology, environmental data science, and human-centered visualization. My focus areas include isotope and soil geochemistry, climate-informed taphonomy, and nutrient flux modeling—especially as they inform public health, environmental sensing, and the documentation of the missing and displaced. I enjoy building pipelines that turn complex biological and geochemical data into interactive insights for research, planning, and justice-oriented design.
 
 ---
 </div>
