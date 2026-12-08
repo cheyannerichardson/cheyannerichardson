@@ -2,94 +2,67 @@
 
 # Hi, I'm Cheyanne <img src="./happy_sheltie.gif" width="100px">
 
-Forensic Ecology – Environmental Data Science – Geochemical Visualization – Climate-Informed Taphonomy
+**Technical Writer • Systems & Data Documentation • MedTech & Regulated Workflows**
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:cheyanne.richardson@proton.me)
+
+</div>
+
+---
 
 ## About Me
 
-I’m a data analyst with a background in cultural resource management and occupational therapy, now focusing on forensic ecology, environmental data science, and spatial visualization.
-I approach data as both a technical framework and a form of storytelling—one that connects people, landscapes, and evidence.
-Through spatial and geochemical analysis, I aim to translate complex environmental and biological patterns into insights that can one day inform human rights investigations, climate resilience, and ecological understanding.
+I am a **Technical Writer** with a **Master of Science in Occupational Therapy** and a background in **clinical and scientific research**, transitioning into **MedTech and healthcare technology**.
+
+My work in healthcare and archaeological research taught me how to translate complex, regulated information into **actionable, user-centered documentation**. Whether I am writing product guides, internal SOPs, clinical workflows, or system documentation, my goal is to make complex tools easy to understand and safe to operate.
+
+Alongside my writing background, I bring hands-on technical fluency in **SQL, PopSQL, Microsoft Excel, Markdown, and Git/GitHub**—allowing me to collaborate directly with engineers and data teams, inspect schemas and datasets firsthand, and document technical systems accurately.
 
 ```mermaid
 graph LR
-    A[Occupational Therapy] --> B[Data Analysis & Spatial Skills]
-    C[Cultural Heritage] --> B
-    D[SQL<br/>Python<br/>Tableau<br/>Excel<br/>GIS Tools] --> B
-    B --> E[Forensic Ecology<br/>Environmental Data Science<br/>Geochemical Modeling]
-    E --> F[Human Rights<br/>Environmental Resilience<br/>Science Communication]
-
+    A[M.S. in Occupational Therapy<br/>Clinical & Regulatory Docs] --> B[Systems & Technical<br/>Documentation]
+    C[Gault School Research<br/>Scientific & Archival Docs] --> B
+    D[SQL & PopSQL<br/>Excel Modeling<br/>Markdown & Git] --> B
+    B --> E[SOPs, Data Dictionaries<br/>& Audit-Ready Guides]
+    E --> F[MedTech & Healthcare<br/>Technical Writer]
 ```
 
-## 🛠️ Current Toolkit
+### Technical & Regulated Writing Foundation
 
-| Toolkit | Learning | Status | Projects |
-|----------|-----------|---------|-----------|
-| 💾 **SQL** | 🟢 Active | Integrating isotope, soil, and climate datasets; building ETL pipelines | Gravesoil Nutrient Flux, geoFOR PMI Kinetics |
-| 🐍 **Python** | 🟡 Building | Modeling decomposition, nutrient flux, and geochemical signals (pandas, scikit‑learn, scipy) | EAAF Provenancing, geoFOR PMI Kinetics |
-| 📊 **Excel** | 🟢 Strong | Managing field/lab data and performing temporal‑spatial trend analysis | Vass Pig Data Integration |
-| 📈 **Tableau** | 🟡 Building | Designing accessible, justice‑oriented visualizations and dashboards | EAAF Dashboard, Nutrient Flux Flow |
-| 🌍 **Geospatial Tools** | 🟡 Exploring | Mapping ecological and forensic processes via GIS + remote sensing | Climate–Decomposition Mapping |
-| ⚖️ **Data4Justice Accelerator** | 🔵 Upcoming| Preparing to apply for Summer 2026; focus on ethical data analytics and human‑rights applications | Ongoing Applied Projects |
-
-## Professional Foundation
-
-<div align="left">
-With a foundation in both healthcare and cultural heritage work, I bring precision, analytical rigor, and accountatbility to complex data enviroments:
-
-```
-Occupational Therapy
-├── Create accurate, compliance-ready technical documentation
-├── Workflow optimization
-└── Regulated data standards
-
-Cultural Resource Management
-├── Gault School of Archaeology
-├── Texas Historical Commission
-├── Artifact cataloging
-└── Data validation + integrity
-```
-These expereinces have strengthened my ability to:
-
-```
-├── Organize and validate structured datasets
-├── Uphold data integrity and consistenty
-├── Communicate technical findings to diverse stakeholders
-└── Navigate both modern and legacy information systems
-```
-</div>
-
-## 🎯 What I'm Building
-<div align="left">
-
-I’m building a career that bridges data science, environmental forensics, and human-centered research. My work focuses on how biological, chemical, and climatic processes intersect with questions of identity, memory, and justice. Through projects in isotope geochemistry, decomposition ecology, and data visualization, I explore how science can help uncover hidden stories in the landscape—connecting environmental insight with human rights and resilience.
-
-- **SQL** → Integrating isotope, soil, and climate datasets into clean, reliable foundations  
-- **Python** → Modeling decomposition, nutrient flux, and geochemical signals with scalable workflows  
-- **Tableau** → Turning forensic and environmental data into transparent, justice‑oriented visualizations  
-- **Excel** → Managing field and lab records for temporal and spatial pattern analysis  
-- **Geospatial Tools** → Mapping ecological processes and human histories across landscapes  
-- **Data4Justice Accelerator** → Strengthening data ethics and human‑rights‑centered analytics through applied projects bridging forensic science, equity, and accountability
-
-</div>
-
-## 🔮 Long-term Vision
-
-> *forensic ecology + human rights + geochemical insight = science with empathy and environmental resilience*
-
-<div align='left'>
-
-🎯 Future Goal: I’m working toward a path that bridges forensic ecology, environmental data science, and biological anthropology—using analytical tools to trace how people, climate, and landscape intersect. My goal is to pursue an MSc in Forensic Taphonomy (University of Edinburgh) and later a DPhil in Biological Anthropology (Oxford), focusing on isotope geochemistry, decomposition ecology, and climate-resilient forensics.
-
-🌟 Mission: I’m driven by the idea that environmental data can reveal more than ecological change—it can help locate the missing, protect vulnerable ecosystems, and preserve memory. Through projects combining forensic chemistry, remote sensing, and data visualization, I hope to collaborate with organizations like the EAAF (Argentine Forensic Anthropology Team), ICMP, and the Human Rights Data Analysis Group (HRDAG) to support science that restores truth, accountability, and connection between people and their environments.
-
-</div>
-
-## 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/cheyanne-richardson)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:cheyanne.richardson@proton.me)
-
-**Open to projects:** I’m interested in data-intensive projects at the intersection of forensic ecology, environmental data science, and human-centered visualization. My focus areas include isotope and soil geochemistry, climate-informed taphonomy, and nutrient flux modeling—especially as they inform public health, environmental sensing, and the documentation of the missing and displaced. I enjoy building pipelines that turn complex biological and geochemical data into interactive insights for research, planning, and justice-oriented design.
+* **Clinical & Compliance Documentation (M.S. in Occupational Therapy):** Authored audit-ready clinical reports, formal medical correspondence, and standardized workflows under strict healthcare privacy and regulatory standards.
+* **Scientific & Research Documentation (Gault School of Archaeological Research):** Produced structured technical field reports, metadata catalogs, and validation logs—maintaining strict data integrity and provenance across complex research repositories.
 
 ---
-</div>
+
+## 🛠️ Current Toolkit & Documentation Stack
+
+| Tool / Domain | Proficiency | Application & Documentation Focus |
+| :--- | :--- | :--- |
+| **Technical Writing & SOPs** | 🟢 Core | Authoring system setup guides, data dictionaries, compliance specs, and end-user onboarding workflows |
+| **SQL & PopSQL** | 🟢 Active | Designing normalized relational schemas, writing aggregation queries, and documenting database logic |
+| **Microsoft Excel** | 🟢 Strong | Building multi-sheet relational workbooks, data validation rules, conditional heatmaps, and KPI dashboards |
+| **Markdown** | 🟢 Strong | Structuring clean, scannable repository documentation, technical references, and specification tables |
+| **Git & GitHub** | 🟢 Active | Managing version-controlled documentation suites, structured repositories, and reproducible project workflows |
+
+---
+
+## 📂 Featured Documentation & Data Projects
+
+### 1. [SRKW & Chinook Salmon Longitudinal Data Analysis](https://github.com) *(Update link to exact repo)*
+* **Stack:** `PopSQL` • `SQL` • `Markdown`
+* **Focus:** Designed a normalized relational schema (`pod_census`) and authored end-to-end technical documentation, a complete data dictionary, and NULL-safe aggregation queries evaluating 53 years of population census records alongside multi-year environmental datasets.
+
+### 2. [Excel Data Modeling & Decision Support Documentation](https://github.com) *(Update link to exact repo)*
+* **Stack:** `Microsoft Excel` • `Data Governance` • `Technical SOPs`
+* **Focus:** Authored comprehensive system manuals, formula references, and validation checklists across six applied workbooks—covering multi-source payroll compliance, weighted multi-criteria decision matrices, supply-chain procurement tracking, and scenario-based risk modeling.
+
+---
+
+## Target Focus
+
+> *Clinical & scientific rigor + structured data modeling = clear, auditable technical documentation.*
+
+I am currently seeking **Technical Writer** opportunities with **MedTech startups and healthcare technology teams** where I can own product documentation, API/data schemas, internal SOPs, and compliance-ready user guides.
+
+**Open to:** Full-time Technical Writer roles, Systems Documentation Specialist positions, and MedTech documentation projects.
