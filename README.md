@@ -21,11 +21,11 @@ Alongside my writing background, I bring hands-on technical fluency in **SQL, Po
 
 ```mermaid
 graph LR
-    A[M.S. in Occupational Therapy<br/>Clinical & Regulatory Docs] --> B[Systems & Technical<br/>Documentation]
-    C[Gault School Research<br/>Scientific & Archival Docs] --> B
-    D[SQL & PopSQL<br/>Excel Modeling<br/>Markdown & Git] --> B
-    B --> E[SOPs, Data Dictionaries<br/>& Audit-Ready Guides]
-    E --> F[MedTech & Healthcare<br/>Technical Writer]
+    A["M.S. in Occupational Therapy<br/>Clinical & Regulatory Docs"] --> B["Systems & Technical<br/>Documentation"]
+    C["Gault School Research<br/>Scientific & Archival Docs"] --> B
+    D["SQL & PopSQL<br/>Excel Modeling<br/>Markdown & Git"] --> B
+    B --> E["SOPs, Data Dictionaries<br/>& Audit-Ready Guides"]
+    E --> F["MedTech & Healthcare<br/>Technical Writer"]
 ```
 
 ### Technical & Regulated Writing Foundation
