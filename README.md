@@ -4,7 +4,7 @@
 
 **Technical Writer • Systems & Data Documentation • MedTech & Regulated Workflows**
 
-[[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
 [![Email](https://shields.io)](mailto:cheyanne.richardson@proton.me)
 
 </div>
